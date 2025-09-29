@@ -1,0 +1,36 @@
+{
+    "manifest_version": 3,
+    "name": "Job Posted Date Finder (Greenhouse / AshbyHQ)",
+    "version": "1.0.0",
+    "description": "Shows job posting date/time in a small floating window for Greenhouse and AshbyHQ job pages.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "host_permissions": [
+        "*://*.greenhouse.io/*",
+        "*://*.ashbyhq.com/*",
+        "*://*.ashby.co/*"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Job Posted Date Finder"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.greenhouse.io/*",
+                "*://*.ashbyhq.com/*",
+                "*://*.ashby.co/*"
+            ],
+            "js": [
+                "content_script.js"
+            ],
+            "css": [
+                "styles.css"
+            ],
+            "run_at": "document_end"
+        }
+    ]
+}

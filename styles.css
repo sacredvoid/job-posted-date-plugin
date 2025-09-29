@@ -1,0 +1,35 @@
+#jpdf-floating-date {
+position: fixed;
+right: 12px;
+bottom: 12px;
+width: 240px;
+background: rgba(22,22,22,0.95);
+color: #fff;
+font-family: Arial, sans-serif;
+font-size: 12px;
+border-radius: 8px;
+box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+z-index: 2147483647; /* max z-index to stay on top */
+padding: 8px 10px;
+}
+
+
+#jpdf-floating-date .jpdf-header {
+font-weight: 600;
+cursor: pointer;
+margin-bottom: 6px;
+}
+
+
+#jpdf-floating-date .jpdf-body {
+word-break: break-word;
+line-height: 1.2;
+min-height: 24px;
+}
+
+
+#jpdf-floating-date .jpdf-footer {
+margin-top: 6px;
+font-size: 10px;
+opacity: 0.8;
+}
